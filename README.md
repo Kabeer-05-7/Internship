@@ -1,2 +1,2 @@
 # INTERNSHIP
-Internship_Projects
+Internship_Project
